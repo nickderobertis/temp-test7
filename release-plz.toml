@@ -1,0 +1,6 @@
+[workspace]
+git_only = true
+publish = false
+changelog_update = true
+git_tag_name = "spike-release-plz-probe-20261211124053-v{{ version }}"
+git_release_name = "spike-release-plz-probe-20261211124053-v{{ version }}"
