@@ -1,6 +1,6 @@
 [package]
 name = "spike-release-plz-probe"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Throwaway crate for spike-gh-capture; never published"
 license = "MIT"
